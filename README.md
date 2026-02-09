@@ -21,6 +21,7 @@ To analyze employee attrition and uncover key factors influencing workforce turn
 - Salary slab–wise attrition distribution  
 - Job role–wise attrition comparison  
 - Attrition trends based on **years at the company**
+<img width="1277" height="715" alt="Dashboard Preview" src="https://github.com/user-attachments/assets/aa6cec28-a4cd-42b5-91cf-cab64e90313d" />
 
 ---
 
